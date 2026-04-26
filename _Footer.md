@@ -1,0 +1,1 @@
+[Source code](https://github.com/Nykenik24/enkrypted/tree/main) | [Issues](https://github.com/Nykenik24/enkrypted/issues) | [PRs](https://github.com/Nykenik24/enkrypted/pulls)
