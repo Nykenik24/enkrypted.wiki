@@ -1,16 +1,14 @@
-# Spec
-
-## Format
+# Format
 
 Events must be declared like this:
 
-### Name of the event
+## Name of the event
 
-#### Description
+### Description
 
 Brief description of the event, how and when to use it, etc.
 
-#### Definition
+### Definition
 
 ```json
 {
