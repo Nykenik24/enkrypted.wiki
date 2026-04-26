@@ -19,4 +19,13 @@ Brief description of the event, how and when to use it, etc.
 }
 ```
 
+#### Reply (if the event has one)
+```json
+{
+  "kind": "enkr:<ns>:<name>",
+  "data": { ... },
+  "repliesTo": "<id>"
+}
+```
+
 ---
